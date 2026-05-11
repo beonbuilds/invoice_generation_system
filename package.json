@@ -1,0 +1,20 @@
+{
+  "name": "invoice-generation-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web-based invoice generation system built with the MERN stack.",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "start": "npm run dev",
+    "install:all": "npm install",
+    "build": "npm run build --workspace frontend",
+    "test": "npm run lint --workspace frontend"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
